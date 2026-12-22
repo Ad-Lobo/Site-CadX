@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR" data-lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CadX Lab – Prótese dentária digital em Uberlândia | Digital dental lab</title>
+<meta name="description" content="CadX Lab: laboratório de prótese dentária digital em Uberlândia-MG. Lentes de contato, protocolos, overdentures, guias cirúrgicos e design CAD remoto em exocad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#0E1013;color:#ECEEF0;font-family:Inter,system-ui,sans-serif;line-height:1.55}
+a{color:#8FDCCF}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.brand{font-family:'Space Grotesk',Inter,sans-serif}
+html[data-lang="pt"] .en,html[data-lang="en"] .pt{display:none}
+header{position:sticky;top:0;z-index:10;background:rgba(14,16,19,.92);backdrop-filter:blur(8px);border-bottom:1px solid #1E2329}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.brand{font-size:26px;line-height:1;letter-spacing:-.5px}
+.brand b{font-weight:700}.brand i{font-style:normal;font-weight:700;color:#2DD4BF}
+nav{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px}
+nav a{color:#C9CED4;text-decoration:none;padding:8px 0}
+nav a:hover{color:#fff}
+.lang{display:inline-flex;border:1px solid #333A42;border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:#9AA3AD;font:600 14px Inter,sans-serif;padding:10px 14px;min-height:44px;cursor:pointer}
+html[data-lang="pt"] .lang [data-set="pt"],html[data-lang="en"] .lang [data-set="en"]{background:#2DD4BF;color:#0E1013}
+.hero{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-top:64px;padding-bottom:72px}
+.hero .txt{flex:999 1 460px;min-width:0}
+.hero .pic{flex:1 1 300px;min-width:0}
+.hero .pic img{width:100%;max-height:520px;object-fit:cover;border-radius:20px;display:block}
+.kicker{margin:0 0 16px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#8FDCCF;font-weight:600}
+h1{margin:0 0 20px;font-size:clamp(36px,6vw,56px);line-height:1.08}
+.lead{margin:0 0 28px;font-size:18px;color:#B7BEC6;max-width:600px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px}
+.btn.solid{background:#2DD4BF;color:#0E1013}.btn.solid:hover{background:#5EEAD4}
+.btn.line{border:1px solid #3A4048;color:#ECEEF0}.btn.line:hover{border-color:#8FDCCF}
+section{padding:72px 0;border-top:1px solid #1A1E23}
+h2{margin:0 0 8px;font-size:clamp(28px,4vw,38px);font-weight:600}
+.sub{margin:0 0 36px;color:#9AA3AD;font-size:17px;max-width:680px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.card{background:#161A1F;border:1px solid #23282F;border-radius:18px;padding:24px}
+.card h3{margin:0 0 8px;font-size:20px;font-weight:600}
+.card p{margin:0;color:#AEB5BD;font-size:15px}
+.ico{width:40px;height:40px;border-radius:10px;background:#12302D;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.gal{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.gal figure{margin:0;background:#161A1F;border:1px solid #23282F;border-radius:16px;overflow:hidden}
+.gal img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:#000}
+.gal figcaption{padding:12px 16px 14px;font-size:15px;font-weight:500;color:#DDE1E5}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.n{font-family:'Space Grotesk',sans-serif;color:#2DD4BF;font-weight:700;margin-bottom:8px}
+.about{display:flex;flex-wrap:wrap;gap:32px}
+.about .bio{flex:999 1 440px;min-width:0}
+.about .facts{flex:1 1 300px;display:grid;gap:12px;align-content:start}
+.fact{background:#161A1F;border:1px solid #23282F;border-radius:14px;padding:16px 18px}
+.fact strong{display:block;font-family:'Space Grotesk',sans-serif;font-size:18px}
+.fact span{color:#9AA3AD;font-size:14px}
+.bio p{color:#B7BEC6;font-size:17px;margin:0 0 16px}
+.contact{background:#161A1F;border:1px solid #2A3038;border-radius:24px;padding:40px 32px;display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:center}
+.contact .l{flex:999 1 400px;min-width:0}
+.contact .r{flex:1 1 300px;display:flex;flex-direction:column;gap:10px}
+.contact .r .btn{width:100%}
+.muted{color:#9AA3AD;font-size:14px;text-align:center}
+@media (max-width:700px){header{position:static}.hero{padding-top:40px}}
+footer{border-top:1px solid #1A1E23;padding:28px 0;text-align:center;color:#8A939D;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap bar">
+<a class="logo" href="#top" aria-label="CadX Lab">
+<svg width="40" height="40" viewBox="0 0 100 100" aria-hidden="true"><line x1="14" y1="14" x2="86" y2="86" stroke="#2DD4BF" stroke-width="20"/><line x1="86" y1="14" x2="14" y2="86" stroke="#FFFFFF" stroke-width="20"/><path d="M36 34 C36 26 42 24 46 27 C48 28 52 28 54 27 C58 24 64 26 64 34 C64 42 62 46 60 52 C59 58 58 68 55 68 C52 68 52 58 50 56 C48 58 48 68 45 68 C42 68 41 58 40 52 C38 46 36 42 36 34 Z" fill="#0E1013" stroke="#0E1013" stroke-width="7" stroke-linejoin="round"/></svg>
+<span class="brand"><b>Cad</b><i>X</i> Lab</span>
+</a>
+<nav aria-label="Menu">
+<a href="#servicos"><span class="pt">Serviços</span><span class="en">Services</span></a>
+<a href="#portfolio"><span class="pt">Portfólio</span><span class="en">Portfolio</span></a>
+<a href="#enviar"><span class="pt">Como enviar</span><span class="en">How it works</span></a>
+<a href="#sobre-mim"><span class="pt">Sobre mim</span><span class="en">About me</span></a>
+<a href="#contato"><span class="pt">Contato</span><span class="en">Contact</span></a>
+</nav>
+<div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-set="pt">PT</button><button type="button" data-set="en">EN</button></div>
+</div>
+</header>
+
+<main id="top">
+<div class="wrap hero">
+<div class="txt">
+<p class="kicker"><span class="pt">Laboratório de prótese digital · Uberlândia-MG</span><span class="en">Digital dental lab · Remote exocad design</span></p>
+<h1><span class="pt">Prótese dentária digital, planejada por um dentista.</span><span class="en">Digital prosthetics, designed by a dentist.</span></h1>
+<p class="lead"><span class="pt">Lentes de contato, protocolos, overdentures e guias cirúrgicos com fluxo 100% digital, e um cirurgião-dentista especialista em implante e prótese à frente de cada caso.</span><span class="en">Crowns, veneers, implant cases and full arches designed in exocad DentalCAD by a dental surgeon with specialist training in implantology and implant prosthetics.</span></p>
+<div class="btns">
+<a class="btn solid" href="https://wa.me/5534984235305"><span class="pt">Falar no WhatsApp</span><span class="en">WhatsApp us</span></a>
+<a class="btn line" href="#portfolio"><span class="pt">Ver portfólio</span><span class="en">See our work</span></a>
+</div>
+</div>
+<div class="pic"><img src="img/exocad-laptop.jpg" width="608" height="900" alt="Projeto de arco completo no exocad / Full-arch design in exocad"></div>
+</div>
+
+<section id="servicos">
+<div class="wrap">
+<h2><span class="pt">Serviços</span><span class="en">Services</span></h2>
+<p class="sub"><span class="pt">Trabalhos fresados e impressos, sem cerâmica manual: precisão e repetibilidade em cada peça.</span><span class="en">For dentists and labs: production in Uberlândia, or STL and exocad project files delivered remotely.</span></p>
+<div class="grid">
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2DD4BF" stroke-width="2" aria-hidden="true"><path d="M5 9c0-4 3-5 5-4 1 .5 3 .5 4 0 2-1 5 0 5 4 0 3-1 5-2 8-1 3-2 4-3 2l-1-4-1 4c-1 2-2 1-3-2-1-3-4-5-4-8z"/></svg></div><h3><span class="pt">Lentes de contato e facetas</span><span class="en">Veneers</span></h3><p><span class="pt">Planejamento estético digital, com previsibilidade do resultado.</span><span class="en">Digital smile design for esthetic, predictable results.</span></p></div>
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2DD4BF" stroke-width="2" aria-hidden="true"><path d="M3 14c3-6 15-6 18 0"/><path d="M6 13v4M10 11v6M14 11v6M18 13v4"/></svg></div><h3><span class="pt">Protocolos e full arch</span><span class="en">Full arch &amp; All-on-X</span></h3><p><span class="pt">Próteses sobre implante de arco completo, com oclusão equilibrada.</span><span class="en">Full-arch implant restorations with balanced occlusion.</span></p></div>
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2DD4BF" stroke-width="2" aria-hidden="true"><path d="M4 12c2-5 14-5 16 0v3H4z"/><path d="M8 15v4M16 15v4"/></svg></div><h3>Overdentures</h3><p><span class="pt">Próteses totais e sobre implantes, com estética e retenção.</span><span class="en">Complete and implant-retained dentures.</span></p></div>
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2DD4BF" stroke-width="2" aria-hidden="true"><path d="M12 3v12M9 6h6M10 15h4l-1 6h-2z"/></svg></div><h3><span class="pt">Guias cirúrgicos e implante</span><span class="en">Implant cases &amp; guides</span></h3><p><span class="pt">Guias e coroas sobre implante pensados com olhar clínico.</span><span class="en">Implant crowns, abutments and planning from a clinician’s view.</span></p></div>
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2DD4BF" stroke-width="2" aria-hidden="true"><rect x="5" y="6" width="14" height="12" rx="4"/></svg></div><h3><span class="pt">Coroas e provisórios</span><span class="en">Crowns &amp; provisionals</span></h3><p><span class="pt">Anatomia, contatos e oclusão com alta precisão.</span><span class="en">Anatomy, contacts and occlusion designed for a precise fit.</span></p></div>
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2DD4BF" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3><span class="pt">Design CAD remoto</span><span class="en">Remote CAD design</span></h3><p><span class="pt">Projetos em exocad para laboratórios e clínicas, entregues em STL.</span><span class="en">Single units in 24 h, full arch and implant cases in 48–72 h.</span></p></div>
+</div>
+</div>
+</section>
+
+<section id="portfolio">
+<div class="wrap">
+<h2><span class="pt">Portfólio</span><span class="en">Portfolio</span></h2>
+<p class="sub"><span class="pt">Casos desenhados por mim no exocad DentalCAD.</span><span class="en">Cases designed by me in exocad DentalCAD.</span></p>
+<div class="gal">
+<figure><img src="img/implant-plan-hd.jpg" alt=""><figcaption><span class="pt">Planejamento de implante</span><span class="en">Implant planning</span></figcaption></figure>
+<figure><img src="img/full-arch-bridge.jpg" alt=""><figcaption><span class="pt">Ponte de arco completo</span><span class="en">Full-arch bridge</span></figcaption></figure>
+<figure><img src="img/veneers.jpg" alt=""><figcaption><span class="pt">Lentes anteriores</span><span class="en">Anterior veneers</span></figcaption></figure>
+<figure><img src="img/full-arch-upper.jpg" alt=""><figcaption><span class="pt">Coroas do arco superior</span><span class="en">Upper arch crowns</span></figcaption></figure>
+<figure><img src="img/crown-occlusion.jpg" alt=""><figcaption><span class="pt">Coroa unitária em oclusão</span><span class="en">Single crown in occlusion</span></figcaption></figure>
+<figure><img src="img/waxup.jpg" alt=""><figcaption><span class="pt">Mock-up impresso no modelo</span><span class="en">Printed mock-up on model</span></figcaption></figure>
+<figure><img src="img/veneers-render.jpg" alt=""><figcaption><span class="pt">Facetas no modelo digital</span><span class="en">Veneers on digital model</span></figcaption></figure>
+<figure><img src="img/provisional.jpg" alt=""><figcaption><span class="pt">Provisório</span><span class="en">Provisional bridge</span></figcaption></figure>
+<figure><img src="img/single-unit.jpg" alt=""><figcaption><span class="pt">Elemento unitário</span><span class="en">Single unit</span></figcaption></figure>
+<figure><img src="img/arch-occlusal.jpg" alt=""><figcaption><span class="pt">Arco completo, vista oclusal</span><span class="en">Full arch, occlusal view</span></figcaption></figure>
+<figure><img src="img/model-articulated.jpg" alt=""><figcaption><span class="pt">Modelos articulados</span><span class="en">Articulated models</span></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section id="enviar">
+<div class="wrap">
+<h2><span class="pt">Como enviar o seu caso</span><span class="en">How it works</span></h2>
+<p class="sub"><span class="pt">Prazos combinados por tipo de trabalho.</span><span class="en">Up to two adjustments included, returned within 24 h.</span></p>
+<ol class="steps">
+<li class="card"><div class="n">01</div><h3><span class="pt">Escaneie e envie</span><span class="en">Send the case</span></h3><p><span class="pt">Arquivos STL do escaneamento intraoral, registro de mordida e prescrição por WhatsApp, e-mail ou link.</span><span class="en">STL scans, bite and prescription by your portal, Drive or WeTransfer.</span></p></li>
+<li class="card"><div class="n">02</div><h3><span class="pt">Ou nós buscamos</span><span class="en">Design</span></h3><p><span class="pt">Em Uberlândia, nosso motoboy retira moldagens e modelos no consultório.</span><span class="en">Designed in exocad with clinical judgement on occlusion and esthetics.</span></p></li>
+<li class="card"><div class="n">03</div><h3><span class="pt">Planejamento digital</span><span class="en">Review</span></h3><p><span class="pt">O caso é desenhado no exocad; nos casos estéticos, você aprova o projeto antes da produção.</span><span class="en">You check the design; we adjust it if needed.</span></p></li>
+<li class="card"><div class="n">04</div><h3><span class="pt">Produção e entrega</span><span class="en">Delivery</span></h3><p><span class="pt">Fresagem ou impressão 3D e entrega pelo motoboy, Correios ou transportadora.</span><span class="en">STL or exocad project, ready for your mill or printer.</span></p></li>
+</ol>
+</div>
+</section>
+
+<section id="sobre">
+<div class="wrap">
+<h2><span class="pt">Sobre o laboratório</span><span class="en">About the lab</span></h2>
+<p class="sub"><span class="pt">O CadX Lab é um laboratório de prótese digital em Uberlândia-MG. Todo trabalho é planejado no exocad e produzido por fresagem ou impressão 3D, com uma equipe de protéticos para cerâmica, próteses totais e resinas e estruturas fundidas.</span><span class="en">CadX Lab is a digital dental lab in Uberlândia, Brazil. Every case is designed in exocad and produced by milling or 3D printing. Working hours overlap with the US and Europe.</span></p>
+</div>
+</section>
+
+<section id="sobre-mim">
+<div class="wrap about">
+<div class="bio">
+<h2><span class="pt">Sobre mim</span><span class="en">About me</span></h2>
+<p><span class="pt">Sou o Dr. Adolpho Carneiro, cirurgião-dentista formado pela Faciplac (Brasília-DF) e responsável pelo planejamento dos casos no CadX Lab.</span><span class="en">I’m Dr. Adolpho Carneiro, a dental surgeon who graduated from Faciplac (Brasília, Brazil), and I plan every case at CadX Lab.</span></p>
+<p><span class="pt">Desde 2007 atuo na clínica, em consultórios particulares, redes odontológicas e na saúde pública, com prótese total, PPR, implantes, estética com lentes de contato e ortodontia. Sou especialista em Implantodontia e Prótese sobre Implantes e em Ortodontia e Ortopedia Facial, e fui professor na ABO-GO em Implantodontia, Carga Imediata e Protocolos.</span><span class="en">I have worked clinically since 2007, in private practices, dental groups and public health, with complete and partial dentures, implants, veneers and orthodontics. I hold specialist training in Implantology and Implant Prosthetics and in Orthodontics, and I taught implantology, immediate loading and full-arch protocols at ABO-GO.</span></p>
+<p><span class="pt">Hoje uno essa experiência clínica ao design digital em exocad: cada projeto é pensado do jeito que um dentista precisa receber.</span><span class="en">Today I bring that clinical experience to digital design in exocad: every case is designed the way a dentist needs to receive it.</span></p>
+</div>
+<div class="facts">
+<div class="fact"><strong><span class="pt">Odontologia – Faciplac</span><span class="en">DDS – Faciplac</span></strong><span>Brasília-DF, 2008</span></div>
+<div class="fact"><strong><span class="pt">Implantodontia e Prótese sobre Implantes</span><span class="en">Implantology &amp; Implant Prosthetics</span></strong><span>IBPG, 2009–2012 · ABO-GO, 2010–2011</span></div>
+<div class="fact"><strong><span class="pt">Ortodontia e Ortopedia Facial</span><span class="en">Orthodontics &amp; Facial Orthopedics</span></strong><span>Instituto Marcelo Pedreira, 2014–2016</span></div>
+<div class="fact"><strong><span class="pt">Professor auxiliar – ABO-GO</span><span class="en">Assistant lecturer – ABO-GO</span></strong><span>2011–2012</span></div>
+<div class="fact"><strong>exocad DentalCAD</strong><span><span class="pt">Formação certificada, 2026</span><span class="en">Certified training, 2026</span></span></div>
+</div>
+</div>
+</section>
+
+<section id="contato">
+<div class="wrap">
+<div class="contact">
+<div class="l">
+<h2><span class="pt">Vamos conversar sobre o seu caso</span><span class="en">Your first case is on us</span></h2>
+<p class="sub" style="margin:0"><span class="pt">Fale com a gente pelo WhatsApp ou por e-mail.</span><span class="en">Send one case and judge the result before we talk about volume and pricing.</span></p>
+</div>
+<div class="r">
+<a class="btn solid" href="https://wa.me/5534984235305">WhatsApp +55 34 98423-5305</a>
+<a class="btn line" href="mailto:dradolpho@gmail.com">dradolpho@gmail.com</a>
+<p class="muted" style="margin:4px 0 0">CadX Lab · Uberlândia, MG – <span class="pt">Brasil</span><span class="en">Brazil</span></p>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">CadX Lab · Adolpho Carneiro, DDS · Uberlândia, MG</div></footer>
+
+<script>
+(function(){
+  var root=document.documentElement, saved=null;
+  try{saved=localStorage.getItem('cadx-lang')}catch(e){}
+  var lang=saved||((navigator.language||'pt').toLowerCase().indexOf('pt')===0?'pt':'en');
+  function set(l){root.setAttribute('data-lang',l);root.lang=l==='pt'?'pt-BR':'en';try{localStorage.setItem('cadx-lang',l)}catch(e){}}
+  set(lang);
+  document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){set(b.getAttribute('data-set'))})});
+})();
+</script>
+</body>
+</html>
